@@ -110,72 +110,6 @@
       <li>Email: ws99345 [at] kist.re.kr</li>
     </ul>
 
-- name: "Mincheol Kim (김민철)"
-  role: "MS Intern"
-  group: "Researchers"
-  photo: "mincheol.jpg"
-  affiliation: "Korea Institute of Science and Technology (KIST)"
-  interests: ["Solid State Ionics", "Triple-Conducting Oxides"]
-  scholar_url: "https://scholar.google.co.kr/citations?hl=ko&user=1p9o0VIAAAAJ"
-  bio: |
-    <strong>Education</strong>
-    <ul>
-      <li>
-        MS in Renewable Energy, Korea Univ. (2024-2026)<br>
-        <small><em>with Dr. Ho-Il Ji & Dr. Ji-Won Son</em></small>
-      </li>
-      <li>
-        BS in Chemistry, Hannam University (2018-2024)
-      </li>
-    </ul>
-
-    <strong>Employment</strong>
-    <ul>
-      <li>
-        MS Intern, KIST (2026-Present)<br>
-        <small><em>with Dr. Ho-Il Ji</em></small>
-      </li>
-    </ul>
-
-    <strong>Contact Information</strong>
-    <ul>
-      <li>Email: kmc5387 [at] kist.re.kr</li>
-    </ul>
-
-- name: "Dogeun Yoon (윤도근)"
-  role: "MS Intern"
-  group: "Researchers"
-  photo: "dogeun.jpg"
-  affiliation: |
-    Korea Institute of Science and Technology (KIST)<br>
-  interests: ["Proton Conductors", "Solid State Ionics"]
-  scholar_url: "https://scholar.google.co.kr/citations?user=YgPjLtEAAAAJ&hl=ko&oi=sra"
-  bio: |
-    <strong>Education</strong>
-    <ul>
-      <li>
-        MS in Mechanical Engineering, Yonsei Univ. (2024-2026)<br>
-        <small><em>with Dr. Ho-Il Ji</em></small>
-      </li>
-      <li>
-        BS in Mechanical Engineering, Seoul National University of Science and Technology (2016-2024)
-      </li>
-    </ul>
-
-    <strong>Employment</strong>
-    <ul>
-      <li>
-        MS Intern, KIST (2026-Present)<br>
-        <small><em>with Dr. Ho-Il Ji</em></small>
-      </li>
-      <li>Student Intern, KIST (2023-2024)</li>
-    </ul>
-
-    <strong>Contact Information</strong>
-    <ul>
-      <li>Email: 124515 [at] kist.re.kr</li>
-    </ul>
-
 - name: "Hyeonwoo Kim (김현우)"
   role: "PhD Student"
   group: "Students"
@@ -211,32 +145,6 @@
       <li>Email: hyeonwoo [at] kist.re.kr</li>
     </ul>
 
-- name: "Minji Kang (강민지)"
-  role: "MS Student"
-  group: "Students"
-  photo: "minji.jpg"
-  affiliation: |
-    Korea Institute of Science and Technology (KIST)<br>
-    Korea University
-  interests: ["Proton Conductors", "Exsolution"]
-  scholar_url: ""
-  bio: |
-    <strong>Education</strong>
-    <ul>
-      <li>
-        MS in Materials Science & Engineering, Korea Univ. (2025-Present)<br>
-        <small><em>with Dr. Ho-Il Ji</em></small>
-      </li>
-      <li>
-        BS in Chemical Engineering, Soongsil University (2018-2023)
-      </li>
-    </ul>
-
-    <strong>Contact Information</strong>
-    <ul>
-      <li>Email: 125001 [at] kist.re.kr</li>
-    </ul>
-
 - name: "Hyunsoo Kim (김현수)"
   role: "MS/PhD Student"
   group: "Students"
@@ -262,6 +170,30 @@
     <ul>
       <li>Email: t260149 [at] kist.re.kr</li>
     </ul>
+
+- name: "Minji Kang (강민지)"
+  role: "MS Student (2025-2027)"
+  group: "Alumni"
+  photo: "minji.jpg"
+  affiliation: "" 
+  interests: ["Proton Conductors", "Exsolution"] 
+  scholar_url: ""
+
+- name: "Dogeun Yoon (윤도근)"
+  role: "Student Intern, KIST (2023-2024), MS Student (2024-2026), MS Intern (2026)"
+  group: "Alumni"
+  photo: "dogeun.jpg"
+  affiliation: "Current: PhD Student, Universität Bayreuth, Germany"
+  interests: ["Proton Conductors", "Solid State Ionics"] 
+  scholar_url: "https://scholar.google.co.kr/citations?user=YgPjLtEAAAAJ&hl=ko&oi=sra"
+
+- name: "Mincheol Kim (김민철)"
+  role: "MS Student (2024-2026), MS Intern (2026)"
+  group: "Alumni"
+  photo: "mincheol.jpg"
+  affiliation: "Current: PhD Student, RWTH Aachen University, Germany"
+  interests: ["Solid State Ionics", "Triple-Conducting Oxides"]
+  scholar_url: "https://scholar.google.co.kr/citations?hl=ko&user=1p9o0VIAAAAJ"
 
 - name: "Seulchan Kim (김슬찬)"
   role: "MS Student (2022-2024), MS Intern (2024-2026)"
